@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Chat</title>
+    <link rel="stylesheet" href="/css/chat.css">
+    <!-- Prueba con mi pc
+    <script src="http://10.200.242.202:2000/socket.io/socket.io.js"></script>
+    -->
+    <script src="http://localhost:2000/socket.io/socket.io.js"></script>
+    <script src="/js/chat.js"></script>
+</head>
+<body data-username="<%= username %>" data-channel-id="<%= channelId %>">
+    <form id="salaChats" action="/salaChats" method="get"></form>
+    <button type='submit' class="back-btn" form="salaChats">
+        <p>Back</p>
+    </button>
+    <main class="chat-container">
+        <div class="messages-area">
+            
+        </div>
+        <form class="input-area" method="post">
+            <input type="text" placeholder="Escribe tu mensaje..." class="chat-input">
+            <button type="button" class="btn attach">📎</button>
+            <button type="button" class="btn chatgpt">ChatGPT</button>
+            <button type="submit" class="btn send">Enviar</button>
+        </form>
+    </main>
+</body>
+</html>

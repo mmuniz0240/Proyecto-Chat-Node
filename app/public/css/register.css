@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f172a; /* azul muy oscuro */
+    font-family: Arial, sans-serif;
+    color: #f1f5f9; /* texto claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ========== CONTENEDOR PRINCIPAL ========== */
+.register-container {
+    background-color: #1e293b; /* cuadro azul oscuro */
+    padding: 40px;
+    border-radius: 16px;
+    width: 350px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.register-container h1 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ========== FORMULARIO ========== */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #cbd5e1; /* gris claro */
+}
+
+.form-group input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #0f172a;
+    color: #f1f5f9;
+    font-size: 14px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+    transition: 0.2s ease;
+}
+
+.form-group input:focus {
+    background-color: #15203a;
+    box-shadow: 0 0 0 2px #2563eb;
+}
+
+/* ========== BOTÓN DE REGISTRO ========== */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb; /* azul tipo hover de tus cajas */
+    border: none;
+    border-radius: 10px;
+    color: #f1f5f9;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #1e40af;
+    transform: translateY(-2px);
+}
+
+/* ========== ENLACE DE LOGIN ========== */
+.login-link {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.login-link a {
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}

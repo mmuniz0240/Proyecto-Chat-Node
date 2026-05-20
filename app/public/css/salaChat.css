@@ -1,0 +1,167 @@
+/* Estilos Generales */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0f172a;
+    font-family: Arial, sans-serif;
+    color: #f1f5f9;
+}
+
+/* Header */
+.header {
+    width: 100%;
+    background-color: #1e293b;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #f1f5f9;
+}
+
+/* Contenedor Principal */
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex: 1;
+    padding: 40px 20px;
+}
+
+/* Chat Boxes */
+.chat-box {
+    width: 260px;
+    height: 180px;
+    background-color: #1e293b;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f1f5f9;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 22px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.chat-box:hover {
+    background-color: #2563eb;
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.45);
+}
+
+/* Responsive chats */
+@media (max-width: 600px) {
+    .chat-box {
+        width: 180px;
+        height: 130px;
+        font-size: 18px;
+    }
+}
+
+/* Desplegable Usuario */
+
+.header-right {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.user-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Avatar redondo */
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #60a5fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.user-avatar:hover {
+    transform: scale(1.05);
+}
+
+/* Menú desplegable */
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background-color: #1e293b;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    width: 220px;
+    padding: 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.25s ease;
+    z-index: 1000;
+    border: 1px solid #374151;
+}
+
+
+.dropdown-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+.user-info {
+    padding: 14px 18px;
+    color: #f1f5f9;
+    font-size: 15px;
+    border-bottom: 1px solid #475569;
+}
+
+.user-info strong {
+    color: #60a5fa;
+}
+
+/* Botón logout centrado */
+.logout-btn-dropdown {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 90%;
+    margin: 12px auto;
+    display: block;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.logout-btn-dropdown:hover {
+    background-color: #b91c1c;
+}
+
+/* Responsive menú */
+@media (max-width: 600px) {
+    .header-right {
+        right: 20px;
+    }
+}
